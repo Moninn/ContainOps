@@ -1,0 +1,31 @@
+<main class="page">
+  <div class="hero">
+<img src="/logo31.png" alt="Logo 31">
+
+  </div>
+
+  <section class="card">
+    <p class="sub">Connectez-vous pour accéder au tableau de bord</p>
+
+    <form class="form" (ngSubmit)="onSubmit()" #loginForm="ngForm">
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email"
+               placeholder="nom@exemple.com" required aria-required="true"
+               [(ngModel)]="email" />
+      </div>
+
+      <div class="field">
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" autocomplete="current-password"
+               placeholder="Votre mot de passe" required aria-required="true"
+               [(ngModel)]="password" />
+      </div>
+
+      <div class="actions">
+        <button class="btn" type="submit">Connexion</button>
+      </div>
+    </form>
+  </section>
+</main>
+
